@@ -1,0 +1,2 @@
+DBMS lecture notes
+College exam notes database systems normalization

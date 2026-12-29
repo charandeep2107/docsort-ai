@@ -1,0 +1,36 @@
+scenario,strategy,accuracy,wrongAuto,intervention,falseChanges,delay,recovery
+Stable,Fixed,1.0,0.0,0.5,0,,
+Stable,Latest,1.0,0.0,0.5,0,,
+Stable,Two consistent,1.0,0.0,0.5,0,,
+Stable,Rolling,1.0,0.0,0.5,0,,
+Stable,ADWIN,1.0,0.0,0.5,0,,
+Stable,Page-Hinkley,1.0,0.0,0.5,0,,
+Stable,Adaptive,1.0,0.0,0.5,0,,
+Sudden,Fixed,0.5,0.5166666666666667,0.5,0,,
+Sudden,Latest,0.9583333333333334,0.06666666666666667,0.5,0,4.0,5.0
+Sudden,Two consistent,0.9166666666666666,0.13333333333333333,0.5,0,9.0,10.0
+Sudden,Rolling,0.8916666666666666,0.15,0.5,0,12.0,13.0
+Sudden,ADWIN,0.6583333333333333,0.4166666666666667,0.5,0,40.0,41.0
+Sudden,Page-Hinkley,0.875,0.15,0.5,0,14.0,15.0
+Sudden,Adaptive,0.9,0.15,0.5,0,11.0,12.0
+Gradual,Fixed,0.5166666666666666,0.48333333333333334,0.5,0,,0.0
+Gradual,Latest,0.825,0.2,0.5,8,4.0,17.0
+Gradual,Two consistent,0.875,0.15,0.5,0,14.0,0.0
+Gradual,Rolling,0.875,0.15,0.5,0,14.0,0.0
+Gradual,ADWIN,0.6166666666666667,0.4,0.5,0,47.0,0.0
+Gradual,Page-Hinkley,0.8666666666666667,0.15,0.5,0,15.0,0.0
+Gradual,Adaptive,0.8666666666666667,0.15,0.5,0,15.0,0.0
+Exceptions,Fixed,0.8833333333333333,0.11666666666666667,0.5,0,,
+Exceptions,Latest,0.7916666666666666,0.21666666666666667,0.5,12,,
+Exceptions,Two consistent,0.8666666666666667,0.11666666666666667,0.5,2,,
+Exceptions,Rolling,0.8833333333333333,0.11666666666666667,0.5,0,,
+Exceptions,ADWIN,0.8833333333333333,0.11666666666666667,0.5,0,,
+Exceptions,Page-Hinkley,0.8833333333333333,0.11666666666666667,0.5,0,,
+Exceptions,Adaptive,0.8833333333333333,0.11666666666666667,0.5,0,,
+Contradictory rules,Fixed,1.0,0.0,0.6083333333333333,0,,
+Contradictory rules,Latest,1.0,0.0,0.6083333333333333,0,,
+Contradictory rules,Two consistent,1.0,0.0,0.6083333333333333,0,,
+Contradictory rules,Rolling,1.0,0.0,0.6083333333333333,0,,
+Contradictory rules,ADWIN,1.0,0.0,0.6083333333333333,0,,
+Contradictory rules,Page-Hinkley,1.0,0.0,0.6083333333333333,0,,
+Contradictory rules,Adaptive,1.0,0.0,0.6083333333333333,0,,

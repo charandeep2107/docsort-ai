@@ -1,0 +1,7 @@
+# Evaluation data and demo files
+
+All examples were authored for this project. These synthetic examples have no third-party dataset dependencies. The authoring intent is unrestricted reuse of the sample text under CC0 1.0. No user files enter the experiment.
+
+* `Demo` contains ten ordinary files in two levels. The two Markdown resumes are byte-identical. An internship certificate has a misleading name. Regenerate missing originals with `.venv/bin/python scripts/demo.py`. Existing names are skipped. Use a fresh destination argument to avoid mixing prior results.
+* `backend/ml/corpus.py` contains eleven category rows, each with ten individually authored phrases in fixed order. The first six train the estimators, the next two calibrate and select, and the last two measure test performance. No shared source document, user or templating engine was used. Repeated vocabulary is intentional. These short English phrases do not represent typical OCR noise, long documents, languages or personal archives.
+* Drift streams are generated independently in `research/run.py`. Each strategy sees the same order and label schedule, with no model state shared between runs. There are no human participants or real-world claims. For external validation, obtain licensed or consented documents and keep each source user, template family, near duplicate cluster and revision chain entirely in one split. No third-party personal document dataset is included.
