@@ -1,0 +1,65 @@
+{
+  "name": "docsort-ai",
+  "productName": "DocSort AI",
+  "version": "1.0.0",
+  "private": true,
+  "main": "desktop/main.cjs",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build frontend",
+    "start": "node scripts/start.cjs",
+    "test": "vitest run && node --test tests/*.cjs",
+    "package": "npm run build && electron-builder --publish never"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56",
+    "@resvg/resvg-js": "^2.6.2",
+    "@tailwindcss/vite": "^4",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "electron": "45.8.2",
+    "electron-builder": "^26.0.0",
+    "framer-motion": "^12",
+    "lucide-react": "^0.560",
+    "prettier": "^3",
+    "react": "^19",
+    "react-dom": "^19",
+    "recharts": "^3",
+    "tailwindcss": "^4",
+    "typescript": "^5.9",
+    "vite": "^7",
+    "vitest": "^4"
+  },
+  "build": {
+    "appId": "local.docsort.ai",
+    "files": [
+      "desktop/**/*",
+      "frontend/dist/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "dist/docsort-server",
+        "to": "server"
+      },
+      {
+        "from": "resources",
+        "to": "resources"
+      }
+    ],
+    "mac": {
+      "target": "dir",
+      "category": "public.app-category.productivity"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "directories": {
+      "output": "release"
+    },
+    "electronDist": "node_modules/electron/dist",
+    "icon": "assets/icon.png"
+  }
+}
